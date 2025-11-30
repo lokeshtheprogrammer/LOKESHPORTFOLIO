@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Certifications | Lokesh Prabu J</title>
+  <meta name="description" content="View all certifications earned by Lokesh Prabu J, an AI and Full-Stack Developer." />
+  <meta name="author" content="Lokesh Prabu J" />
+  <meta name="keywords" content="Certifications, Lokesh Prabu J, AI, Full-Stack, Developer" />
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Certifications | Lokesh Prabu J" />
+  <meta property="og:description" content="A comprehensive list of certifications earned by Lokesh Prabu J." />
+  <meta property="og:image" content="images/profile.jpg" />
+  <meta property="og:url" content="https://lokeshtheprogrammer.github.io/Portfolio/certifications.html" />
+  <meta property="og:type" content="website" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="navbar">
+      <div class="nav-left">
+        <div class="nav-logo">L</div>
+        <div class="nav-title">
+          <div class="nav-title-main">Certifications</div>
+          <div class="nav-title-sub">All Credentials of Lokesh</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html#top" class="nav-link">Home</a>
+        <a href="index.html#certifications" class="nav-link nav-link-primary">Back to Portfolio</a>
+      </nav>
+    </header>
+
+    <section class="reveal">
+      <div class="section-header">
+        <h2 class="section-title">All Certifications</h2>
+        <p class="section-subtitle">Scrollable grid. Click to preview.</p>
+      </div>
+      <div class="cards-grid">
+        <!-- same placeholders; you can keep adding more cards easily -->
+        <div class="card cert-card"
+             data-modal-type="cert"
+             data-title="AWS Cloud Practitioner (CLF-C02)"
+             data-img="images/aws-placeholder.jpg"
+             data-org="Amazon Web Services"
+             data-link="#">
+          <div class="cert-thumb-wrap">
+            <img src="images/aws-placeholder.jpg" alt="AWS Cloud Practitioner" class="cert-thumb">
+          </div>
+          <div class="card-body">
+            Validates understanding of AWS cloud concepts, services, security and pricing.
+          </div>
+        </div>
+
+        <div class="card cert-card"
+             data-modal-type="cert"
+             data-title="Oracle AI Vector Search & APEX"
+             data-img="images/Oracle AI Vector Search.jpeg"
+             data-org="Oracle"
+             data-link="#">
+          <div class="cert-thumb-wrap">
+            <img src="images/Oracle AI Vector Search.jpeg" alt="Oracle AI" class="cert-thumb">
+          </div>
+          <div class="card-body">
+            Built AI search and apps using Oracle APEX, REST APIs, and vector search.
+          </div>
+        </div>
+
+        <div class="card cert-card"
+             data-modal-type="cert"
+             data-title="Google Generative AI"
+             data-img="images/google-genai-placeholde.png"
+             data-org="Google"
+             data-link="#">
+          <div class="cert-thumb-wrap">
+            <img src="images/google-genai-placeholde.png" alt="Google Generative AI" class="cert-thumb">
+          </div>
+          <div class="card-body">
+            Covered LLM basics, generative models, and prompt design patterns.
+          </div>
+        </div>
+
+        <div class="card cert-card"
+             data-modal-type="cert"
+             data-title="Artificial Intelligence – Infosys Springboard"
+             data-img="images/infosys-ai-placeholder.jpeg"
+             data-org="Infosys Springboard"
+             data-link="#">
+          <div class="cert-thumb-wrap">
+            <img src="images/infosys-ai-placeholder.jpeg" alt="Infosys AI" class="cert-thumb">
+          </div>
+          <div class="card-body">
+            Introduction to AI, supervised & unsupervised learning, evaluation metrics.
+          </div>
+        </div>
+
+        <div class="card cert-card"
+             data-modal-type="cert"
+             data-title="IoT – NPTEL"
+             data-img="images/iot-placeholder.jpeg"
+             data-org="NPTEL"
+             data-link="#">
+          <div class="cert-thumb-wrap">
+            <img src="images/iot-placeholder.jpeg" alt="IoT" class="cert-thumb">
+          </div>
+          <div class="card-body">
+            Sensor networks, edge devices, communication protocols and real-time IoT scenarios.
+          </div>
+        </div>
+
+        <!-- Add more cert-card blocks as needed -->
+      </div>
+    </section>
+
+    <footer class="footer">
+      © <span id="year"></span> Lokesh Prabu J · AI & Full-Stack Developer
+    </footer>
+  </div>
+
+  <!-- Same modal -->
+  <div id="modalOverlay" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" id="modalCloseBtn">✕</button>
+      <img id="modalImage" class="modal-image" src="" alt="Preview" />
+      <h3 id="modalTitle" class="modal-title"></h3>
+      <p id="modalSubtitle" class="modal-subtitle"></p>
+      <p id="modalDescription" class="modal-description"></p>
+      <a id="modalLink" href="#" target="_blank" class="btn btn-primary modal-link-btn">Open Link</a>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
